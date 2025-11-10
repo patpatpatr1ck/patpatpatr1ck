@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My name is Patrick and I am a first-year PhD student.
+My name is Patrick and I am a second-year PhD student.
 
 <!--
 **patpatpatr1ck/patpatpatr1ck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
